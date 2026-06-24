@@ -1,0 +1,8 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="channel1" tvg-logo="https://i.postimg.cc/m24HWZC3/20260624-172239.jpg" group-title="News", ToffeeT20
+https://prod-cdn01-live.toffeelive.com/live/BDVSAUS-26/0/master_4000.m3u8
+
+
+#EXTINF:-1 tvg-id="channel1" tvg-logo="https://i.postimg.cc/NFDfctwv/channels4-profile.jpg" group-title="News", Sky Cricket
+https://api.sportzfy24.com/refer/proxy.php?id=65&amp;ts=https%3A%2F%2Fsalam-de-rasc-87.rtbcdn.ru%2Fdive%2Friver-6-604.rtbcdn.ru%2F2R0ulXfTGDdD7t4CB_MmsA%2Fstream%2Fgenetta-302.m9.rutube.ru%2FknUwQPEhpLHlc2yAWM49Qg%2F1778403811%2F7c13a51576b9ff2601f08f5d57dd5169%2F720p_stream.m3u8
